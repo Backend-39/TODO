@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TODO | Students</title>
+</head>
+<body>
+    <h2>{{turi}} Studentlar ro'yhati</h2>
+    <hr>
+    {%if students%}
+        {%for student in students%}
+            <a href="/students/{{student.id}}/">
+                {{forloop.counter}}.{{student.ism}}
+            </a>
+            <br>
+        {%endfor%}
+    {%endif%}
+    <hr>
+    <a href="/">Asosiy oynaga qaytish</a>
+</body>
+</html>

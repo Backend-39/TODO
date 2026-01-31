@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TODO | {{student.ism}}</title>
+</head>
+<body>
+    <h2>{{student.ism}}</h2>
+    <hr>
+    <p>Yosh: {{student.yosh}}</p>
+    <p>Kurs: {{student.kurs}}</p>
+    <hr>
+    <h3>{{student.ism}} ning rejalari (10-top):</h3>
+        {%for reja in student.reja_set.all%}
+            <p>{{forloop.counter}}. {{reja.sarlavha}}</p>
+            <br>
+        {%endfor%}
+    <hr>
+    <a href="/">Asosiy oynaga qaytish</a>
+</body>
+</html>
